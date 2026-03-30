@@ -131,3 +131,8 @@ This project uses the `instagram-private-api`.
 
 ## 📄 License
 MIT
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/arjun1194-insta-mcp).
+
